@@ -1,2 +1,2 @@
 # Smart-applicant-and-tracking-system
-sample
+first demo git project
